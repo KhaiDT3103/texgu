@@ -1,0 +1,51 @@
+.correctChar {
+    animation: pop 0.4s ease-out 0s forwards;
+    border-color: rgb(106, 227, 106);
+}
+
+.wrongChar {
+    animation: shake 0.4s ease-in-out;
+}
+
+@keyframes pop {
+    0% {
+        transform: scale(0);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes shake {
+    0% {
+        transform: translateX(0);
+    }
+
+    20% {
+        transform: translateX(-6px);
+        background-color: rgb(217, 130, 59);
+    }
+
+    40% {
+        transform: translateX(6px);
+        background-color: rgb(217, 130, 59);
+    }
+
+    60% {
+        transform: translateX(-4px);
+        background-color: rgb(217, 130, 59);
+    }
+
+    80% {
+        transform: translateX(4px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
